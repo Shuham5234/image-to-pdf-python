@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="tool-box">
+<div class="card">
+<h1 >Image to PDF</h1><br>
+<p  >Convert JPG, PNG images to PDF in one click</p><br>
+<form method="post" action="/convert" enctype="multipart/form-data">
+<label class="upload"><br>
+<i class="fa-solid fa-cloud-arrow-up" ></i>
+Select Images
+<br><br>
+<input type="file" name="images" multiple required hidden>
+</label>
+<br><br>
+<button class="red big">Convert to PDF</button>
+</form>
+</div>
+</div>
+{% endblock %}

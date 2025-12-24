@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Image to PDF</title>
+<link rel="stylesheet" href="/static/css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<nav class="navbar">
+<div class="logo"><i class="fa-solid fa-file-pdf"></i> Image to PDF</div>
+{% if session.user %}
+<div class="nav-links">
+<a href="/dashboard">Tools</a>
+{% if session.role=='admin' %}<a href="/admin">Admin</a>{% endif %}
+<a href="/logout">Logout</a>
+</div>
+{% endif %}
+</nav>
+{% block content %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="card wide">
+<h2>Admin Dashboard</h2>
+<table>
+<tr><th>ID</th><th>Username</th><th>Role</th><th>Action</th></tr>
+{% for u in users %}
+<tr>
+<td>{{u[0]}}</td><td>{{u[1]}}</td><td>{{u[2]}}</td>
+<td><a class="danger" href="/delete/{{u[0]}}">Delete</a></td>
+</tr>
+{% endfor %}
+</table>
+</div>
+{% endblock %}
